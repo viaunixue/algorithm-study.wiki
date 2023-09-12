@@ -1,4 +1,4 @@
- ## 문제 풀이 정리
+ ## 알고리즘 문제 풀이 정리
 
 ### 📁 [백준](https://github.com/almond0115/algorithm/wiki/백준)
 
