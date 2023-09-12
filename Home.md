@@ -2,11 +2,11 @@
 
 ### 📁 [백준](https://github.com/almond0115/algorithm/wiki/백준)
 
-https://www.acmicpc.net/의 문제 풀이 정리
+https://www.acmicpc.net/ 의 문제 풀이 정리
 
 ### 📁 [프로그래머스](https://github.com/almond0115/algorithm/wiki/프로그래머스)
 
-https://programmers.co.kr/의 문제 풀이 정리
+https://programmers.co.kr/ 의 문제 풀이 정리
 
 <!-- ### 📁 [HackerRank](https://github.com/eeeesong/Algorithm/wiki/%F0%9F%93%81-HackerRank)
 
