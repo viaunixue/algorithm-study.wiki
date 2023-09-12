@@ -1,10 +1,10 @@
  ## 알고리즘 문제 풀이 정리
 
-### 📁 [백준](https://github.com/almond0115/algorithm/wiki/백준)
+### 📁 [백준](https://github.com/almond0115/algorithm/wiki/📁-백준)
 
 https://www.acmicpc.net/ 의 문제 풀이 정리
 
-### 📁 [프로그래머스](https://github.com/almond0115/algorithm/wiki/프로그래머스)
+### 📁 [프로그래머스](https://github.com/almond0115/algorithm/wiki/📁-프로그래머스)
 
 https://programmers.co.kr/ 의 문제 풀이 정리
 
