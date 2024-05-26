@@ -8,7 +8,7 @@ https://www.acmicpc.net/ 의 문제 풀이 정리
 
 https://programmers.co.kr/ 의 문제 풀이 정리
 
-### 📁 [LeetCode](https://github.com/eeeesong/Algorithm/wiki/%F0%9F%93%81-LeetCode)
+### 📁 [LeetCode](https://github.com/viaunixue/algorithm-study/wiki/📁-LeetCode)
 
 https://leetcode.com/problemset/ 의 문제 풀이 정리
 
