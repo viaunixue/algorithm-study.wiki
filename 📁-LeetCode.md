@@ -12,10 +12,10 @@
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | --
-2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | Jan 30, 2024 | 🥉 | 종현 |
+2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | May 25, 2024 | 🥉 | 종현 |
 
 ### Hard
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | --
-2309 | [일곱 난쟁이](https://github.com/viaunixue/algorithm-study/blob/main/BackJoon/문자열%2C누적합%2C구현/2309/README.md) | Jan 30, 2024 | 🥉 | 영준, 종현 |
+9999 | [test](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/hard/test/README.md) | May 25, 2024 | 🥉 | 종현 |
