@@ -4,13 +4,15 @@
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | --
-2309 | [일곱 난쟁이](https://github.com/viaunixue/algorithm-study/blob/main/BackJoon/문자열%2C누적합%2C구현/2309/README.md) | Jan 30, 2024 | 🥉 | 영준, 종현 |
+20 | [Valid Parenthese](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/20/README.md) | May 24, 2024 | 🥉 | 종현 |
+1464 | [Maximum Product of Two Elements in an Array](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/1464/README.md) | May 25, 2024 | 🥉 | 종현 |
+2974 | [Minimum Number Game](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/2974/README.md) | May 25, 2024 | 🥉 | 종현 |
 
 ### Medium
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | --
-2309 | [일곱 난쟁이](https://github.com/viaunixue/algorithm-study/blob/main/BackJoon/문자열%2C누적합%2C구현/2309/README.md) | Jan 30, 2024 | 🥉 | 영준, 종현 |
+2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | Jan 30, 2024 | 🥉 | 종현 |
 
 ### Hard
 
