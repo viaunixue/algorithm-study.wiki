@@ -10,7 +10,7 @@ https://programmers.co.kr/ 의 문제 풀이 정리
 
 ### 📁 [LeetCode](https://github.com/eeeesong/Algorithm/wiki/%F0%9F%93%81-LeetCode)
 
-https://leetcode.com/의 문제 풀이 정리
+https://leetcode.com/problemset/의 문제 풀이 정리
 
 ### 📁 [SW Expert Academy](https://github.com/almond0115/algorithm/wiki/📁-SWEA)
 
