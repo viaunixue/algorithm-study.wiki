@@ -14,8 +14,8 @@ https://swexpertacademy.com/main/main.do 의 문제 풀이 정리
 
 <!-- ### 📁 [HackerRank](https://github.com/eeeesong/Algorithm/wiki/%F0%9F%93%81-HackerRank)
 
-https://www.hackerrank.com/의 문제 풀이 정리
+https://www.hackerrank.com/의 문제 풀이 정리-->
 
 ### 📁 [LeetCode](https://github.com/eeeesong/Algorithm/wiki/%F0%9F%93%81-LeetCode)
 
-https://leetcode.com/의 문제 풀이 정리-->
+https://leetcode.com/의 문제 풀이 정리
