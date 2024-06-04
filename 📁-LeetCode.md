@@ -12,7 +12,9 @@
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | :--:
-2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | May 25, 2024 | 🥉 | 종현 |
+2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | May 25, 2024 | 🥈 | 종현 |
+797 | [All Paths From Source to Target](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/797/README.md) | June 1, 2024 | 🥈 | 종현 |
+2415 | [Reverse Odd Levels of Binary Tree](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2415/README.md) | June 3, 2024 | 🥈 | 종현 |
 
 ### Hard
 
