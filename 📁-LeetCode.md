@@ -4,21 +4,22 @@
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | :--:
-20 | [Valid Parenthese](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/20/README.md) | May 24, 2024 | 🥉 | 종현 |
-1464 | [Maximum Product of Two Elements in an Array](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/1464/README.md) | May 25, 2024 | 🥉 | 종현 |
-2974 | [Minimum Number Game](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/2974/README.md) | May 25, 2024 | 🥉 | 종현 |
+20 | [Valid Parenthese](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/20/README.md) | May 24, 2024 | 종현 |
+1464 | [Maximum Product of Two Elements in an Array](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/1464/README.md) | May 25, 2024 | 종현 |
+2974 | [Minimum Number Game](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/easy/2974/README.md) | May 25, 2024 | 종현 |
 
 ### Medium
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | :--:
-2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | May 25, 2024 | 🥈 | 종현 |
-797 | [All Paths From Source to Target](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/797/README.md) | June 1, 2024 | 🥈 | 종현 |
-2415 | [Reverse Odd Levels of Binary Tree](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2415/README.md) | June 3, 2024 | 🥈 | 종현 |
-894 | [All Possible Full Binary Trees](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/894/README.md) | June 6, 2024 | 🥈 | 종현 |
+2336 | [Smallest Number in Infinite Set](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2336/README.md) | May 25, 2024 | 종현 |
+797 | [All Paths From Source to Target](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/797/README.md) | June 1, 2024 | 종현 |
+2415 | [Reverse Odd Levels of Binary Tree](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2415/README.md) | June 3, 2024 | 종현 |
+894 | [All Possible Full Binary Trees](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/894/README.md) | June 6, 2024 | 종현 |
+1043 | [Partition Array for Maximum Sum](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1043/README.md) | June 8, 2024 | 종현 |
 
 ### Hard
 
 번호 | 제목 | 날짜 | 등급 | 푼 사람 
 -- | -- | -- | :--: | :--:
-9999 | [test](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/hard/test/README.md) | May 25, 2024 | 🥉 | 종현 |
+9999 | [test](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/hard/test/README.md) | May 25, 2024 | 종현 |
