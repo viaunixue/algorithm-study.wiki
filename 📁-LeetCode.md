@@ -17,6 +17,7 @@
 2415 | [Reverse Odd Levels of Binary Tree](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/2415/README.md) | June 3, 2024 | 종현 |
 894 | [All Possible Full Binary Trees](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/894/README.md) | June 6, 2024 | 종현 |
 1043 | [Partition Array for Maximum Sum](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1043/README.md) | June 8, 2024 | 종현 |
+1277 | [Count Square Submatrices with All Ones](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1277/README.md) | June 9, 2024 | 종현 |
 
 ### Hard
 
