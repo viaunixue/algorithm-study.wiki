@@ -18,6 +18,8 @@
 894 | [All Possible Full Binary Trees](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/894/README.md) | June 6, 2024 | 종현 |
 1043 | [Partition Array for Maximum Sum](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1043/README.md) | June 8, 2024 | 종현 |
 1277 | [Count Square Submatrices with All Ones](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1277/README.md) | June 9, 2024 | 종현 |
+1011 | [Capacity To Ship Packages Within D Days](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1011/README.md) | June 11, 2024 | 종현 |
+1476 | [Subrectangle Queries](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1476/README.md) | June 13, 2024 | 종현 |
 
 ### Hard
 
