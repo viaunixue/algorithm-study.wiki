@@ -21,7 +21,7 @@
 1011 | [Capacity To Ship Packages Within D Days](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1011/README.md) | June 11, 2024 | 종현 |
 1476 | [Subrectangle Queries](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1476/README.md) | June 13, 2024 | 종현 |
 1282 | [Group the People Given the Group Size They Belong To](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1282/README.md) | June 16, 2024 | 종현 |
-
+1286 | [Iterator for Combination](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1286/README.md) | June 17, 2024 | 종현 |
 ### Hard
 
 번호 | 제목 | 날짜 | 푼 사람 
