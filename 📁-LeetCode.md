@@ -24,7 +24,7 @@
 1286 | [Iterator for Combination](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1286/README.md) | June 17, 2024 | 종현 |
 1529 | [Minimum Suffix Flips](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1529/README.md) | June 19, 2024 | 종현 |
 451 | [Partition Array for Maximum Sum](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/451/README.md) | June 20, 2024 | 종현 |
-347 | [[Top K Frequent Elements](https://github.com/viaunixue/algorithm-study/commit/c880d8cf5741e71facb3b07dbe489446ff445330)](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/347/README.md) | June 20, 2024 | 종현 |
+347 | [Top K Frequent Elements](https://github.com/viaunixue/algorithm-study/commit/c880d8cf5741e71facb3b07dbe489446ff445330)](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/347/README.md) | June 20, 2024 | 종현 |
 
 ### Hard
 
