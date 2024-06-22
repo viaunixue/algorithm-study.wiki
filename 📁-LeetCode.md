@@ -25,6 +25,7 @@
 1529 | [Minimum Suffix Flips](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1529/README.md) | June 19, 2024 | 종현 |
 451 | [Partition Array for Maximum Sum](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/451/README.md) | June 20, 2024 | 종현 |
 347 | [Top K Frequent Elements](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/347/README.md) | June 20, 2024 | 종현 |
+869 | [Reordered Power of 2](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/869/README.md) | June 21, 2024 | 종현 |
 
 ### Hard
 
