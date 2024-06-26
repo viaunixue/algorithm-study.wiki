@@ -26,6 +26,9 @@
 451 | [Partition Array for Maximum Sum](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/451/README.md) | June 20, 2024 | 종현 |
 347 | [Top K Frequent Elements](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/347/README.md) | June 20, 2024 | 종현 |
 869 | [Reordered Power of 2](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/869/README.md) | June 21, 2024 | 종현 |
+1823 | [Find the Winner of the Circular Game](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1823/README.md) | June 25, 2024 | 종현 |
+1845 | [Seat Reservation Manager](https://github.com/viaunixue/algorithm-study/blob/main/leetcode/medium/1845/README.md) | June 26, 2024 | 종현 |
+
 
 ### Hard
 
